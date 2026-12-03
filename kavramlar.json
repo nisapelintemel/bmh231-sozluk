@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "İnsanların aklında kolayca tuttuğu alan adlarını bilgisayarların haberleşmek için kullandığı sayısal IP adreslerine çeviren rehber sistemidir. Tarayıcı bir siteye bağlanmadan önce bu sorguyu yaparak hedef sunucunun yerini bulur.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazdığımızda sitenin hangi IP adresinde barındırıldığını öğrenmek için telefon rehberinden isim arar gibi DNS sorgusu yapılır."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Tarayıcının gönderdiği isteğe karşılık sunucunun verdiği cevabın sonucunu bildiren üç basamaklı sayısal koddur. İsteğin başarılı olup olmadığını, başka bir adrese yönlendirildiğini ya da hata oluştuğunu bu kodlar üzerinden anlarız.",
+    "ornek": "Bir sayfa sorunsuz açıldığında dönen 200 kodu 'her şey yolunda' anlamına gelirken, yanlış yazılan bir linkte karşılaşılan 404 kodu sayfanın bulunamadığını gösterir."
+  },
+  {
+    "id": 3,
+    "terim": "İstek ve Yanıt Başlıkları",
+    "ingilizce": "HTTP Headers",
+    "hafta": 3,
+    "tanim": "HTTP iletişiminde asıl içeriğin yanında gönderilen, verinin türü, boyutu, önbellek kuralları ve tarayıcı bilgisi gibi ek detayları taşıyan üst bilgilerdir. Sunucu ve istemcinin veriyi nasıl yorumlayacağını bu satırlar belirler.",
+    "ornek": "Bir kargonun üzerindeki etikette paketin içindekinin ne tür bir eşya olduğunun yazması gibi, Content-Type başlığı da gelen verinin HTML mi yoksa JSON mu olduğunu tarayıcıya söyler."
+  },
+  {
+    "id": 4,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir yazılım projesine ait tüm kaynak kodların, ayar dosyalarının ve geçmişte yapılan değişiklik kayıtlarının bir arada tutulduğu ana klasör yapısıdır. Hem yerel bilgisayarda hem de GitHub gibi uzak sunucularda barındırılabilir.",
+    "ornek": "bmh231-sozluk adıyla açtığımız GitHub projesi, içindeki README.md ve kavramlar.json dosyalarının geçmişiyle birlikte saklandığı bir depodur."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Proje dosyalarında yapılan değişikliklerin belirli bir zaman damgası ve kısa bir açıklama mesajıyla kalıcı olarak kaydedilmesi işlemidir. Bu sayede proje tarihçesinde adım adım geriye dönmek mümkün olur.",
+    "ornek": "Bir ödev belgesini her büyük düzenlemeden sonra tarih ve not yazarak 'taslak v1', 'son kontrol' diye kaydetmeye benzer."
+  },
+  {
+    "id": 6,
+    "terim": "Dal",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Ana proje kodunu bozmadan yeni özellikler denemek veya hata düzeltmek için açılan bağımsız geliştirme hattıdır. Denenen kod sorunsuz çalıştığında ana dala birleştirilir.",
+    "ornek": "Mevcut çalışan ödev dosyasının bir kopyasını yan klasöre alıp yeni tasarımı orada denedikten sonra asıl dosyaya aktarmak gibidir."
+  },
+  {
+    "id": 7,
+    "terim": "Anlamsal HTML Etiketleri",
+    "ingilizce": "Semantic HTML Elements",
+    "hafta": 5,
+    "tanim": "Sayfadaki bir bölümün yalnızca nasıl görüneceğini değil, ne işe yaradığını ve içeriğinin anlamını da belirten header, nav, main, article ve footer gibi etiketlerdir. Hem arama motorlarının hem de ekran okuyucuların sayfayı doğru anlamasını sağlar.",
+    "ornek": "Her yeri sade div etiketleriyle doldurmak yerine sayfanın üst menüsünü nav, asıl içeriğini ise main etiketi içine almak kitaba bölüm başlıkları koymaya benzer."
+  },
+  {
+    "id": 8,
+    "terim": "Kutu Modeli",
+    "ingilizce": "CSS Box Model",
+    "hafta": 5,
+    "tanim": "Tarayıcının her HTML elemanını içerik, iç boşluk (padding), kenarlık (border) ve dış boşluk (margin) katmanlarından oluşan dikdörtgen bir kutu gibi ele almasıdır. Elemanların sayfadaki gerçek genişliği ve birbirine olan mesafesi bu katmanlarla hesaplanır.",
+    "ornek": "Bir çerçeveli tablonun kendisi içerik, resim ile çerçeve arasındaki paspartu padding, ahşap çerçeve border ve duvardaki diğer tablolarla arasındaki mesafe margin gibidir."
+  },
+  {
+    "id": 9,
+    "terim": "Esnek Kutu Düzeni",
+    "ingilizce": "Flexbox",
+    "hafta": 5,
+    "tanim": "Elemanları tek bir eksen boyunca (yatay veya dikey) kolayca hizalamak, aralarındaki boşlukları dağıtmak ve ekran boyutuna göre esnetmek için kullanılan CSS yerleşim yöntemidir.",
+    "ornek": "Kavram sözlüğümüzdeki kartları masaüstü ekranda yan yana, küçük telefon ekranında ise otomatik olarak alt alta dizmek için Flexbox kullanılabilir."
+  },
+  {
+    "id": 10,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının sunucudan aldığı HTML kodunu bellekte ağaç yapısına dönüştürerek JavaScript ile erişilebilir hale getirdiği canlı sayfa modelidir. Sayfa açıldıktan sonra kullanıcı etkileşimleriyle ekranda yapılan her değişiklik bu ağaç üzerinden gerçekleşir.",
+    "ornek": "Arama kutusuna bir kelime yazdığımızda sadece eşleşen kavram kartlarının ekranda kalması, JavaScript'in DOM ağacındaki düğümleri gizleyip göstermesiyle olur."
+  },
+  {
+    "id": 11,
+    "terim": "Olay Dinleyicisi",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının tıklama, tuşa basma veya sayfa kaydırma gibi belirli bir hareketi gerçekleştirmesini bekleyen ve bu hareket olduğunda ilgili JavaScript kodunu çalıştıran yapıdır.",
+    "ornek": "Bir kapı zilinin basılmayı beklemesi gibi, hafta filtresi butonuna eklenen click dinleyicisi de kullanıcı tıkladığında kartları süzen fonksiyonu tetikler."
+  },
+  {
+    "id": 12,
+    "terim": "Olay Yayılımı",
+    "ingilizce": "Event Bubbling",
+    "hafta": 6,
+    "tanim": "İçteki bir HTML elemanında gerçekleşen olayın önce o elemanda çalışıp ardından sırayla üst kapsayıcı elemanlara doğru yukarı iletilmesidir. Bu özellik sayesinde tek tek her alt elemana dinleyici eklemek yerine üst kapsayıcıdan kontrol yapılabilir.",
+    "ornek": "Bir odadaki masaya vurduğunuzda sesin önce odada, sonra koridorda ve tüm evde duyulması gibi tıklama olayı da çocuk elemandan ebeveyn elemana taşınır."
+  },
+  {
+    "id": 13,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri anahtar-değer çiftleri ve diziler biçiminde düzenli, hem insanlar hem de yazılımlar tarafından kolayca okunabilen metin tabanlı veri değişim formatıdır. Anahtarların mutlaka çift tırnak içinde yazılması ve son elemandan sonra virgül konmaması gerekir.",
+    "ornek": "Kavram sözlüğü verilerini tuttuğumuz kavramlar.json dosyası, her kavramı id, terim ve tanim alanlarıyla taşıyan bir JSON dizisidir."
+  },
+  {
+    "id": 14,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript kodunun tüm sayfayı yeniden yüklemeye gerek duymadan arka planda sunucudan veri çekmesini veya sunucuya veri göndermesini sağlayan modern asenkron arayüzdür.",
+    "ornek": "Sayfa açıkken yalnızca kavramlar.json dosyasını arka planda isteyip gelen veriyi ekrana kart olarak basmak Fetch API ile yapılır."
+  },
+  {
+    "id": 15,
+    "terim": "Asenkron İşlem ve Promise",
+    "ingilizce": "Asynchronous Programming & Promise",
+    "hafta": 7,
+    "tanim": "Sunucudan veri gelmesi gibi zaman alan bir işlemin sonucunu beklerken sayfanın donmasını engelleyen programlama yaklaşımıdır. Promise nesnesi, bu işlemin gelecekte başarıyla tamamlanacağını veya hatayla sonuçlanacağını temsil eden bir söz gibidir.",
+    "ornek": "Restoranda sipariş verdikten sonra masada başka işlerle ilgilenmek, yemek hazır olunca çağrı cihazının çalmasıyla siparişi teslim almaya benzer."
+  },
+  {
+    "id": 16,
+    "terim": "Bileşen Tabanlı Mimari",
+    "ingilizce": "Component-Based Architecture",
+    "hafta": 9,
+    "tanim": "Kullanıcı arayüzünü bağımsız, kendi mantığına ve görünümüne sahip küçük ve tekrar kullanılabilir parçalara bölerek geliştirme yaklaşımıdır. React ve Vue gibi modern frontend araçları bu mantık üzerine kuruludur.",
+    "ornek": "Sitedeki her kavram kartını tek bir şablon bileşen olarak tasarlayıp farklı verilerle 15 kez ekrana basmak bu mimariye örnektir."
+  },
+  {
+    "id": 17,
+    "terim": "Durum Yönetimi",
+    "ingilizce": "State Management",
+    "hafta": 9,
+    "tanim": "Uygulama çalışırken değişebilen verilerin (arama kutusundaki metin, seçili hafta filtresi veya kullanıcının oturum bilgisi gibi) takip edilmesi ve bu veriler değiştiğinde arayüzün otomatik güncellenmesidir.",
+    "ornek": "Kullanıcı 7. hafta butonunu seçtiğinde seçili hafta bilgisinin değişmesi ve buna bağlı olarak ekrandaki kart listesinin anında güncellenmesi durum yönetimidir."
+  },
+  {
+    "id": 18,
+    "terim": "İstemci Taraflı İşleme",
+    "ingilizce": "Client-Side Rendering (CSR)",
+    "hafta": 9,
+    "tanim": "Sunucunun tarayıcıya başlangıçta çoğunlukla boş bir HTML iskeleti ve JavaScript dosyaları göndermesi, asıl sayfa içeriğinin ise kullanıcının tarayıcısında JavaScript tarafından oluşturulması yöntemidir.",
+    "ornek": "Tarayıcıda Ctrl+U ile kaynak koda bakıldığında gövde kısmında metin görünmeyip, JavaScript çalıştıktan sonra sayfa içeriğinin ekranda belirmesi bu yaklaşımla olur."
+  }
+]
