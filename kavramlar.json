@@ -4,143 +4,207 @@
     "terim": "DNS",
     "ingilizce": "Domain Name System",
     "hafta": 3,
-    "tanim": "İnsanların aklında kolayca tuttuğu alan adlarını bilgisayarların haberleşmek için kullandığı sayısal IP adreslerine çeviren rehber sistemidir. Tarayıcı bir siteye bağlanmadan önce bu sorguyu yaparak hedef sunucunun yerini bulur.",
-    "ornek": "Tarayıcıya bozok.edu.tr yazdığımızda sitenin hangi IP adresinde barındırıldığını öğrenmek için telefon rehberinden isim arar gibi DNS sorgusu yapılır."
+    "tanim": "Alan adlarını IP numarasına çevirir. Bilgisayarlar isim anlamaz. Bu yüzden tarayıcı siteyi açmadan önce yazdığımız adresin sayısal karşılığını bulup doğru sunucuya bağlanır.",
+    "ornek": "Adres çubuğuna bozok.edu.tr yazdığımızda sitenin barındığı sunucuyu bulmak için DNS sorgusu çalışır."
   },
   {
     "id": 2,
     "terim": "HTTP Durum Kodu",
     "ingilizce": "HTTP Status Code",
     "hafta": 3,
-    "tanim": "Tarayıcının gönderdiği isteğe karşılık sunucunun verdiği cevabın sonucunu bildiren üç basamaklı sayısal koddur. İsteğin başarılı olup olmadığını, başka bir adrese yönlendirildiğini ya da hata oluştuğunu bu kodlar üzerinden anlarız.",
-    "ornek": "Bir sayfa sorunsuz açıldığında dönen 200 kodu 'her şey yolunda' anlamına gelirken, yanlış yazılan bir linkte karşılaşılan 404 kodu sayfanın bulunamadığını gösterir."
+    "tanim": "Sunucunun tarayıcı isteğine verdiği üç haneli cevaptır. İsteğin tamamlanıp tamamlanmadığını bu koddan anlarız.",
+    "ornek": "F12 Ağ sekmesini açtığımızda normal yüklenen CSS dosyası yanında 200 yazar, olmayan bir dosya çağırırsak 404 döner."
   },
   {
     "id": 3,
     "terim": "İstek ve Yanıt Başlıkları",
     "ingilizce": "HTTP Headers",
     "hafta": 3,
-    "tanim": "HTTP iletişiminde asıl içeriğin yanında gönderilen, verinin türü, boyutu, önbellek kuralları ve tarayıcı bilgisi gibi ek detayları taşıyan üst bilgilerdir. Sunucu ve istemcinin veriyi nasıl yorumlayacağını bu satırlar belirler.",
-    "ornek": "Bir kargonun üzerindeki etikette paketin içindekinin ne tür bir eşya olduğunun yazması gibi, Content-Type başlığı da gelen verinin HTML mi yoksa JSON mu olduğunu tarayıcıya söyler."
+    "tanim": "İstek ve cevap paketlerinin üst kısmında giden ek bilgilerdir. Gelen verinin türü, boyutu ve önbellek süresi burada yazar.",
+    "ornek": "Sunucudan kavramlar.json dosyasını isterken Content-Type satırında application/json yazması tarayıcıya verinin türünü bildirir."
   },
   {
     "id": 4,
     "terim": "Depo",
     "ingilizce": "Repository",
     "hafta": 4,
-    "tanim": "Bir yazılım projesine ait tüm kaynak kodların, ayar dosyalarının ve geçmişte yapılan değişiklik kayıtlarının bir arada tutulduğu ana klasör yapısıdır. Hem yerel bilgisayarda hem de GitHub gibi uzak sunucularda barındırılabilir.",
-    "ornek": "bmh231-sozluk adıyla açtığımız GitHub projesi, içindeki README.md ve kavramlar.json dosyalarının geçmişiyle birlikte saklandığı bir depodur."
+    "tanim": "Projedeki kodları ve yapılan tüm değişiklik kayıtlarını saklayan ana klasördür. Bilgisayarda ya da GitHub üzerinde tutulabilir.",
+    "ornek": "Ders ödevleri için açtığımız bmh231-sozluk projesi bir GitHub deposudur."
   },
   {
     "id": 5,
     "terim": "Commit",
     "ingilizce": "Commit",
     "hafta": 4,
-    "tanim": "Proje dosyalarında yapılan değişikliklerin belirli bir zaman damgası ve kısa bir açıklama mesajıyla kalıcı olarak kaydedilmesi işlemidir. Bu sayede proje tarihçesinde adım adım geriye dönmek mümkün olur.",
-    "ornek": "Bir ödev belgesini her büyük düzenlemeden sonra tarih ve not yazarak 'taslak v1', 'son kontrol' diye kaydetmeye benzer."
+    "tanim": "Değişiklikleri kısa bir notla kaydeder. Sonradan sayfada bir yer bozulursa geçmiş kayıtlara dönüp çalışan eski sürümü kolayca geri getirebiliriz.",
+    "ornek": "CSS dosyasını bitirince CSS eklendi yazıp kaydetmek yeterli."
   },
   {
     "id": 6,
     "terim": "Dal",
     "ingilizce": "Branch",
     "hafta": 4,
-    "tanim": "Ana proje kodunu bozmadan yeni özellikler denemek veya hata düzeltmek için açılan bağımsız geliştirme hattıdır. Denenen kod sorunsuz çalıştığında ana dala birleştirilir.",
-    "ornek": "Mevcut çalışan ödev dosyasının bir kopyasını yan klasöre alıp yeni tasarımı orada denedikten sonra asıl dosyaya aktarmak gibidir."
+    "tanim": "Ana koda dokunmadan ayrı bir kolda deneme yapmayı sağlar. İş bittiğinde sorun çıkmazsa değişiklikler main dalına alınır.",
+    "ornek": "Renkleri değiştirmek için yeni bir dal açıp beğenince main ile birleştirebiliriz."
   },
   {
     "id": 7,
     "terim": "Anlamsal HTML Etiketleri",
     "ingilizce": "Semantic HTML Elements",
     "hafta": 5,
-    "tanim": "Sayfadaki bir bölümün yalnızca nasıl görüneceğini değil, ne işe yaradığını ve içeriğinin anlamını da belirten header, nav, main, article ve footer gibi etiketlerdir. Hem arama motorlarının hem de ekran okuyucuların sayfayı doğru anlamasını sağlar.",
-    "ornek": "Her yeri sade div etiketleriyle doldurmak yerine sayfanın üst menüsünü nav, asıl içeriğini ise main etiketi içine almak kitaba bölüm başlıkları koymaya benzer."
+    "tanim": "Bölümlerin sayfada ne görev yaptığını isminden belli eden etiketlerdir. Her yere div yazmak yerine header, nav, main ve footer kullanırız.",
+    "ornek": "Sayfanın alt kısmını footer içine almak arama motorlarının sayfa yapısını okumasını kolaylaştırır."
   },
   {
     "id": 8,
     "terim": "Kutu Modeli",
     "ingilizce": "CSS Box Model",
     "hafta": 5,
-    "tanim": "Tarayıcının her HTML elemanını içerik, iç boşluk (padding), kenarlık (border) ve dış boşluk (margin) katmanlarından oluşan dikdörtgen bir kutu gibi ele almasıdır. Elemanların sayfadaki gerçek genişliği ve birbirine olan mesafesi bu katmanlarla hesaplanır.",
-    "ornek": "Bir çerçeveli tablonun kendisi içerik, resim ile çerçeve arasındaki paspartu padding, ahşap çerçeve border ve duvardaki diğer tablolarla arasındaki mesafe margin gibidir."
+    "tanim": "Tarayıcı her HTML etiketini içerik, iç boşluk, kenarlık ve dış boşluk katmanlarından oluşan bir kutu gibi çizer. Elemanların sayfadaki toplam genişliğini bu dört parça belirler.",
+    "ornek": "Bir kartın yazısı ile kenarlığı arasına padding: 18px verdiğimizde iç boşluk büyür, kartların arası içinse margin ya da gap kullanırız."
   },
   {
     "id": 9,
     "terim": "Esnek Kutu Düzeni",
     "ingilizce": "Flexbox",
     "hafta": 5,
-    "tanim": "Elemanları tek bir eksen boyunca (yatay veya dikey) kolayca hizalamak, aralarındaki boşlukları dağıtmak ve ekran boyutuna göre esnetmek için kullanılan CSS yerleşim yöntemidir.",
-    "ornek": "Kavram sözlüğümüzdeki kartları masaüstü ekranda yan yana, küçük telefon ekranında ise otomatik olarak alt alta dizmek için Flexbox kullanılabilir."
+    "tanim": "Elemanları tek yönde hizalar. Küçük ekranlara geçince butonların yan yana sıkışıp ekrandan taşmasını engelleyip kolayca alt satıra inmesini sağlar.",
+    "ornek": "Arama kutusu ile hafta butonları sığmayınca aşağı insin diye flex-wrap: wrap yazdık."
   },
   {
     "id": 10,
     "terim": "DOM",
     "ingilizce": "Document Object Model",
     "hafta": 6,
-    "tanim": "Tarayıcının sunucudan aldığı HTML kodunu bellekte ağaç yapısına dönüştürerek JavaScript ile erişilebilir hale getirdiği canlı sayfa modelidir. Sayfa açıldıktan sonra kullanıcı etkileşimleriyle ekranda yapılan her değişiklik bu ağaç üzerinden gerçekleşir.",
-    "ornek": "Arama kutusuna bir kelime yazdığımızda sadece eşleşen kavram kartlarının ekranda kalması, JavaScript'in DOM ağacındaki düğümleri gizleyip göstermesiyle olur."
+    "tanim": "Tarayıcının okuduğu HTML kodunu bellekte ağaç yapısına çevirmesiyle oluşur. Sayfa açıldıktan sonra kullanıcı bir şeye tıkladığında ya da yazı yazdığında ekranda gördüğümüz her değişimi JavaScript bu ağaçtaki düğümleri güncelleyerek yapar.",
+    "ornek": "Final projesinde yeni kavram kartını createElement ile oluşturup sayfaya eklerken DOM ağacına yeni düğüm basmış oluyoruz."
   },
   {
     "id": 11,
     "terim": "Olay Dinleyicisi",
     "ingilizce": "Event Listener",
     "hafta": 6,
-    "tanim": "Kullanıcının tıklama, tuşa basma veya sayfa kaydırma gibi belirli bir hareketi gerçekleştirmesini bekleyen ve bu hareket olduğunda ilgili JavaScript kodunu çalıştıran yapıdır.",
-    "ornek": "Bir kapı zilinin basılmayı beklemesi gibi, hafta filtresi butonuna eklenen click dinleyicisi de kullanıcı tıkladığında kartları süzen fonksiyonu tetikler."
+    "tanim": "Kullanıcının tıklama veya yazı yazma gibi bir hareketini bekleyen kod parçasıdır. Olay gerçekleştiği anda tanımlanan fonksiyon çalışır.",
+    "ornek": "Arama kutusuna input dinleyicisi bağladığımızda her harf basışında kart listesi yeniden süzülür."
   },
   {
     "id": 12,
     "terim": "Olay Yayılımı",
     "ingilizce": "Event Bubbling",
     "hafta": 6,
-    "tanim": "İçteki bir HTML elemanında gerçekleşen olayın önce o elemanda çalışıp ardından sırayla üst kapsayıcı elemanlara doğru yukarı iletilmesidir. Bu özellik sayesinde tek tek her alt elemana dinleyici eklemek yerine üst kapsayıcıdan kontrol yapılabilir.",
-    "ornek": "Bir odadaki masaya vurduğunuzda sesin önce odada, sonra koridorda ve tüm evde duyulması gibi tıklama olayı da çocuk elemandan ebeveyn elemana taşınır."
+    "tanim": "İçteki bir etikette oluşan tıklama olayının sırayla dış kapsayıcı etiketlere doğru yukarı çıkmasıdır. Her butona ayrı kod yazmak yerine kapsayıcı kutuyu dinleyebiliriz.",
+    "ornek": "Kartın içindeki başlığa tıklasak bile tıklama olayı yukarı çıkarak article kartına da ulaşır."
   },
   {
     "id": 13,
     "terim": "JSON",
     "ingilizce": "JavaScript Object Notation",
     "hafta": 7,
-    "tanim": "Verileri anahtar-değer çiftleri ve diziler biçiminde düzenli, hem insanlar hem de yazılımlar tarafından kolayca okunabilen metin tabanlı veri değişim formatıdır. Anahtarların mutlaka çift tırnak içinde yazılması ve son elemandan sonra virgül konmaması gerekir.",
-    "ornek": "Kavram sözlüğü verilerini tuttuğumuz kavramlar.json dosyası, her kavramı id, terim ve tanim alanlarıyla taşıyan bir JSON dizisidir."
+    "tanim": "Verileri süslü parantez ve köşeli parantez içinde anahtar-değer şeklinde tutan sade bir metin biçimidir. Tüm anahtarlar çift tırnakla yazılır.",
+    "ornek": "Sözlükteki 26 terimi id, terim, hafta ve tanim alanlarıyla kavramlar.json dosyasında saklıyoruz."
   },
   {
     "id": 14,
     "terim": "Fetch API",
     "ingilizce": "Fetch API",
     "hafta": 7,
-    "tanim": "JavaScript kodunun tüm sayfayı yeniden yüklemeye gerek duymadan arka planda sunucudan veri çekmesini veya sunucuya veri göndermesini sağlayan modern asenkron arayüzdür.",
-    "ornek": "Sayfa açıkken yalnızca kavramlar.json dosyasını arka planda isteyip gelen veriyi ekrana kart olarak basmak Fetch API ile yapılır."
+    "tanim": "Sayfa yenilenmeden veri çeker. İstek gönderip gelen yanıtı kod içinde JSON biçiminde okuyabiliriz ve aldığımız kayıtları hiç beklemeden ekrandaki listeye ekleyebiliriz.",
+    "ornek": "kavramlar.json dosyasını fetch ile okuyacağız."
   },
   {
     "id": 15,
     "terim": "Asenkron İşlem ve Promise",
     "ingilizce": "Asynchronous Programming & Promise",
     "hafta": 7,
-    "tanim": "Sunucudan veri gelmesi gibi zaman alan bir işlemin sonucunu beklerken sayfanın donmasını engelleyen programlama yaklaşımıdır. Promise nesnesi, bu işlemin gelecekte başarıyla tamamlanacağını veya hatayla sonuçlanacağını temsil eden bir söz gibidir.",
-    "ornek": "Restoranda sipariş verdikten sonra masada başka işlerle ilgilenmek, yemek hazır olunca çağrı cihazının çalmasıyla siparişi teslim almaya benzer."
+    "tanim": "İnternetten veri gelirken sayfanın kilitlenmesini önleyen çalışma şeklidir. Promise nesnesi işlemin tamamlanıp tamamlanmadığını takip eder.",
+    "ornek": "fetch satırından gelen veriyi beklerken await kullanırız ki veri inene kadar tarayıcı donmasın."
   },
   {
     "id": 16,
     "terim": "Bileşen Tabanlı Mimari",
     "ingilizce": "Component-Based Architecture",
     "hafta": 9,
-    "tanim": "Kullanıcı arayüzünü bağımsız, kendi mantığına ve görünümüne sahip küçük ve tekrar kullanılabilir parçalara bölerek geliştirme yaklaşımıdır. React ve Vue gibi modern frontend araçları bu mantık üzerine kuruludur.",
-    "ornek": "Sitedeki her kavram kartını tek bir şablon bileşen olarak tasarlayıp farklı verilerle 15 kez ekrana basmak bu mimariye örnektir."
+    "tanim": "Arayüzü kendi kodu ve görünümü olan küçük parçalara bölme yöntemidir. Aynı kart yapısını kopyala yapıştır yapmadan defalarca kullanabiliriz.",
+    "ornek": "Tek bir KavramKarti yapısı kurup JSON içindeki bütün kelimeleri onunla ekrana basmak buna örnektir."
   },
   {
     "id": 17,
     "terim": "Durum Yönetimi",
     "ingilizce": "State Management",
     "hafta": 9,
-    "tanim": "Uygulama çalışırken değişebilen verilerin (arama kutusundaki metin, seçili hafta filtresi veya kullanıcının oturum bilgisi gibi) takip edilmesi ve bu veriler değiştiğinde arayüzün otomatik güncellenmesidir.",
-    "ornek": "Kullanıcı 7. hafta butonunu seçtiğinde seçili hafta bilgisinin değişmesi ve buna bağlı olarak ekrandaki kart listesinin anında güncellenmesi durum yönetimidir."
+    "tanim": "Sayfa açıkken değişen buton seçimi ya da arama metni gibi bilgileri tutar. Kullanıcı her seçim yaptığında ekrandaki listeyi yeni duruma göre baştan çizmemiz gerekir.",
+    "ornek": "Hafta 5 butonuna basınca ekranda sadece o haftanın kartları kalır."
   },
   {
     "id": 18,
     "terim": "İstemci Taraflı İşleme",
     "ingilizce": "Client-Side Rendering (CSR)",
     "hafta": 9,
-    "tanim": "Sunucunun tarayıcıya başlangıçta çoğunlukla boş bir HTML iskeleti ve JavaScript dosyaları göndermesi, asıl sayfa içeriğinin ise kullanıcının tarayıcısında JavaScript tarafından oluşturulması yöntemidir.",
-    "ornek": "Tarayıcıda Ctrl+U ile kaynak koda bakıldığında gövde kısmında metin görünmeyip, JavaScript çalıştıktan sonra sayfa içeriğinin ekranda belirmesi bu yaklaşımla olur."
+    "tanim": "Sunucunun başta neredeyse boş bir HTML dosyası yollayıp sayfayı kullanıcının tarayıcısında JavaScript ile doldurmasıdır.",
+    "ornek": "Ctrl+U ile sayfa kaynağına baktığımızda kartlar yerine yalnızca boş bir div görünmesi, kartların tarayıcıda çizilmesindendir."
+  },
+  {
+    "id": 19,
+    "terim": "Izgara Düzeni",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 5,
+    "tanim": "Kutuları hem satır hem sütun bazında hizalamak için kullandığımız CSS kuralıdır. Ekran genişledikçe yan yana kaç kart sığacağını otomatik ayarlayabiliriz.",
+    "ornek": "Geniş ekranda 3 sütun görünen kartların 375 piksel telefon ekranında tek sütuna düşmesini stil.css içindeki Grid kuralı sağlar."
+  },
+  {
+    "id": 20,
+    "terim": "CORS Politikası",
+    "ingilizce": "Cross-Origin Resource Sharing",
+    "hafta": 7,
+    "tanim": "Tarayıcının güvenlik sebebiyle başka bir adresten veya yerel dosya yolundan veri çekilmesini engellemesidir.",
+    "ornek": "index.html dosyasını file:// yoluyla çift tıklayıp açtığımızda fetch hata verir; VS Code Live Server ya da GitHub Pages ile açınca çalışır."
+  },
+  {
+    "id": 21,
+    "terim": "Sunucu Taraflı İşleme",
+    "ingilizce": "Server-Side Rendering (SSR)",
+    "hafta": 10,
+    "tanim": "Tam HTML sayfasını sunucuda hazırlar. Kullanıcı sayfaya girdiği anda bütün içerik dolu geldiği için arama motorları da sayfadaki yazıları ilk anda görür.",
+    "ornek": "Ctrl+U yapınca haber metninin doğrudan HTML kodunun içinde çıkması buna örnektir."
+  },
+  {
+    "id": 22,
+    "terim": "Statik Site Üretimi",
+    "ingilizce": "Static Site Generation (SSG)",
+    "hafta": 10,
+    "tanim": "Sayfaların ziyaretçiden önce tek seferde HTML olarak üretilip doğrudan sunulmasıdır. Sunucu her seferinde hesaplama yapmadığı için site çok hızlı açılır.",
+    "ornek": "Ödev 4 projemizin index.html ve stil.css dosyalarının GitHub Pages üzerinde hazır olarak yayınlanması buna benzer."
+  },
+  {
+    "id": 23,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework (Next.js, Astro)",
+    "hafta": 10,
+    "tanim": "React veya Vue üzerine kurulan ve yönlendirme ile SSR/SSG işlerini hazır getiren çatılardır.",
+    "ornek": "Küçük bir React projesinde sayfaları sunucu taraflı derlemek istediğimizde Next.js ya da Astro seçilir."
+  },
+  {
+    "id": 24,
+    "terim": "REST API",
+    "ingilizce": "RESTful Application Programming Interface",
+    "hafta": 11,
+    "tanim": "Ön yüzle sunucu arasında GET, POST, PUT ve DELETE istekleriyle haberleşme kurar. Aradaki veri alışverişi çoğu projede okunması kolay olduğu için JSON biçiminde gider gelir.",
+    "ornek": "Veri almak için GET, yeni kavram eklemek için POST atılır."
+  },
+  {
+    "id": 25,
+    "terim": "Ara Katman Yazılımı",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Sunucuya gelen isteği asıl işleme sokmadan önce arada kontrol eden fonksiyondur. Oturum kontrolü ve hata kaydı işlerini burada toplarız.",
+    "ornek": "Giriş yapmamış bir kullanıcı ayarlar sayfasına gitmek istediğinde onu giriş ekranına yönlendiren kod ara katmanda çalışır."
+  },
+  {
+    "id": 26,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Arka uç kodunda uzun SQL cümleleri yazmak yerine veritabanı tablolarını sınıf ve nesnelerle yönetmektir.",
+    "ornek": "Yeni öğrenci eklerken ham INSERT INTO sorgusu yazmak yerine Ogrenci nesnesi oluşturup kaydetmek ORM sayesindedir."
   }
 ]

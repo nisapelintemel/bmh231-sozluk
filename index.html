@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BMH231 Web Programlama dersi için hazırlanan kavram sözlüğü.">
+  <title>BMH231 Kavram Sözlüğü - Nisa Pelin Temel</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <!-- Ust baslik bolumu -->
+  <header class="ust-baslik">
+    <div class="kapsayici">
+      <h1>BMH231 Kavram Sözlüğü</h1>
+      <p class="aciklama">BMH231 dersinde gördüğümüz web kavramları ve kısa örnekleri.</p>
+      <p class="ogrenci-bilgi">Hazırlayan: Nisa Pelin Temel</p>
+    </div>
+  </header>
+
+  <!-- Arama ve hafta butonlari (Odev 4 icin statik) -->
+  <nav class="arac-cubugu-alani" aria-label="Arama ve hafta süzgeci">
+    <div class="kapsayici arac-cubugu">
+      <div class="arama-alani">
+        <label for="arama-kutusu">Kavram Ara:</label>
+        <input type="search" id="arama-kutusu" name="arama" placeholder="Terim veya tanım yazın...">
+      </div>
+
+      <div class="hafta-dugmeleri">
+        <button type="button" class="hafta-dugme secili">Tümü</button>
+        <button type="button" class="hafta-dugme">Hafta 3</button>
+        <button type="button" class="hafta-dugme">Hafta 4</button>
+        <button type="button" class="hafta-dugme">Hafta 5</button>
+        <button type="button" class="hafta-dugme">Hafta 6</button>
+        <button type="button" class="hafta-dugme">Hafta 7</button>
+        <button type="button" class="hafta-dugme">Hafta 9</button>
+        <button type="button" class="hafta-dugme">Hafta 10</button>
+        <button type="button" class="hafta-dugme">Hafta 11</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="ana-icerik kapsayici">
+    <!-- Ornek kavram kartlari (finalde JSON dosyasindan yuklenecek) -->
+    <div class="kart-listesi">
+      <article class="kart">
+        <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
+        <p class="etiket">Hafta 3</p>
+        <p>Alan adlarını IP numarasına çevirir. Bilgisayarlar isim anlamaz. Bu yüzden tarayıcı siteyi açmadan önce yazdığımız adresin sayısal karşılığını bulup doğru sunucuya bağlanır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Adres çubuğuna bozok.edu.tr yazdığımızda sitenin barındığı sunucuyu bulmak için DNS sorgusu çalışır.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Commit <span class="ingilizce">Commit</span></h2>
+        <p class="etiket">Hafta 4</p>
+        <p>Değişiklikleri kısa bir notla kaydeder. Sonradan sayfada bir yer bozulursa geçmiş kayıtlara dönüp çalışan eski sürümü kolayca geri getirebiliriz.</p>
+        <p class="ornek"><strong>Örnek:</strong> CSS dosyasını bitirince CSS eklendi yazıp kaydetmek yeterli.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Esnek Kutu Düzeni <span class="ingilizce">Flexbox</span></h2>
+        <p class="etiket">Hafta 5</p>
+        <p>Elemanları tek yönde hizalar. Küçük ekranlara geçince butonların yan yana sıkışıp ekrandan taşmasını engelleyip kolayca alt satıra inmesini sağlar.</p>
+        <p class="ornek"><strong>Örnek:</strong> Arama kutusu ile hafta butonları sığmayınca aşağı insin diye flex-wrap: wrap yazdık.</p>
+      </article>
+
+      <article class="kart">
+        <h2>DOM <span class="ingilizce">Document Object Model</span></h2>
+        <p class="etiket">Hafta 6</p>
+        <p>Tarayıcının okuduğu HTML kodunu bellekte ağaç yapısına çevirmesiyle oluşur. Sayfa açıldıktan sonra kullanıcı bir şeye tıkladığında ya da yazı yazdığında ekranda gördüğümüz her değişimi JavaScript bu ağaçtaki düğümleri güncelleyerek yapar.</p>
+        <p class="ornek"><strong>Örnek:</strong> Final projesinde yeni kavram kartını createElement ile oluşturup sayfaya eklerken DOM ağacına yeni düğüm basmış oluyoruz.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Fetch API <span class="ingilizce">Fetch API</span></h2>
+        <p class="etiket">Hafta 7</p>
+        <p>Sayfa yenilenmeden veri çeker. İstek gönderip gelen yanıtı kod içinde JSON biçiminde okuyabiliriz ve aldığımız kayıtları hiç beklemeden ekrandaki listeye ekleyebiliriz.</p>
+        <p class="ornek"><strong>Örnek:</strong> kavramlar.json dosyasını fetch ile okuyacağız.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Durum Yönetimi <span class="ingilizce">State Management</span></h2>
+        <p class="etiket">Hafta 9</p>
+        <p>Sayfa açıkken değişen buton seçimi ya da arama metni gibi bilgileri tutar. Kullanıcı her seçim yaptığında ekrandaki listeyi yeni duruma göre baştan çizmemiz gerekir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Hafta 5 butonuna basınca ekranda sadece o haftanın kartları kalır.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Sunucu Taraflı İşleme <span class="ingilizce">Server-Side Rendering (SSR)</span></h2>
+        <p class="etiket">Hafta 10</p>
+        <p>Tam HTML sayfasını sunucuda hazırlar. Kullanıcı sayfaya girdiği anda bütün içerik dolu geldiği için arama motorları da sayfadaki yazıları ilk anda görür.</p>
+        <p class="ornek"><strong>Örnek:</strong> Ctrl+U yapınca haber metninin doğrudan HTML kodunun içinde çıkması buna örnektir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>REST API <span class="ingilizce">RESTful Application Programming Interface</span></h2>
+        <p class="etiket">Hafta 11</p>
+        <p>Ön yüzle sunucu arasında GET, POST, PUT ve DELETE istekleriyle haberleşme kurar. Aradaki veri alışverişi çoğu projede okunması kolay olduğu için JSON biçiminde gider gelir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Veri almak için GET, yeni kavram eklemek için POST atılır.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici">
+      <p>BMH231 Web Programlama - Öğrenci No: 16008125084 - 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
