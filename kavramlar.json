@@ -101,7 +101,7 @@
     "ingilizce": "JavaScript Object Notation",
     "hafta": 7,
     "tanim": "Verileri süslü parantez ve köşeli parantez içinde anahtar-değer şeklinde tutan sade bir metin biçimidir. Tüm anahtarlar çift tırnakla yazılır.",
-    "ornek": "Sözlükteki 26 terimi id, terim, hafta ve tanim alanlarıyla kavramlar.json dosyasında saklıyoruz."
+    "ornek": "Sözlükteki 32 terimi id, terim, hafta ve tanim alanlarıyla kavramlar.json dosyasında saklıyoruz."
   },
   {
     "id": 14,
@@ -109,7 +109,7 @@
     "ingilizce": "Fetch API",
     "hafta": 7,
     "tanim": "Sayfa yenilenmeden veri çeker. İstek gönderip gelen yanıtı kod içinde JSON biçiminde okuyabiliriz ve aldığımız kayıtları hiç beklemeden ekrandaki listeye ekleyebiliriz.",
-    "ornek": "kavramlar.json dosyasını fetch ile okuyacağız."
+    "ornek": "kavramlar.json dosyasını fetch ile okuyup kartları oluşturuyoruz."
   },
   {
     "id": 15,
@@ -206,5 +206,53 @@
     "hafta": 11,
     "tanim": "Arka uç kodunda uzun SQL cümleleri yazmak yerine veritabanı tablolarını sınıf ve nesnelerle yönetmektir.",
     "ornek": "Yeni öğrenci eklerken ham INSERT INTO sorgusu yazmak yerine Ogrenci nesnesi oluşturup kaydetmek ORM sayesindedir."
+  },
+  {
+    "id": 27,
+    "terim": "Yerel Depolama",
+    "ingilizce": "localStorage",
+    "hafta": 6,
+    "tanim": "Tarayıcıda küçük ayarları saklar. Sayfayı yenilesek ya da sekmeyi kapatıp açsak bile bu veriler silinmez.",
+    "ornek": "Koyu tema seçimini kaybetmemek için localStorage kullanılır."
+  },
+  {
+    "id": 28,
+    "terim": "Hidrasyon",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Sunucudan hazır gelen HTML kodunun tarayıcıda JavaScript ile etkileşimli hale getirilmesidir. Böylece sayfa hem hızlı açılır hem butonlar çalışır.",
+    "ornek": "İlk anda görünen bir sepete ekle butonunun JavaScript inince tıklanabilir olması bu adımdır."
+  },
+  {
+    "id": 29,
+    "terim": "JWT Kimlik Doğrulama",
+    "ingilizce": "JSON Web Token",
+    "hafta": 11,
+    "tanim": "Giriş yaptıktan sonra sunucunun verdiği imzalı bir metin biletidir. Her sayfada tekrar şifre sormaz.",
+    "ornek": "Öğrenci sisteminde ders notlarını açarken tarayıcının Authorization başlığında bu bilet yollanır."
+  },
+  {
+    "id": 30,
+    "terim": "HTTPS ve TLS",
+    "ingilizce": "Hypertext Transfer Protocol Secure",
+    "hafta": 12,
+    "tanim": "Tarayıcıyla sunucu arasındaki veriyi TLS ile şifreler. Aradaki başka birinin şifreleri ya da mesajları okumasını engeller.",
+    "ornek": "GitHub Pages bağlantısının https:// ile başlaması ve kilit simgesi çıkması bundandır."
+  },
+  {
+    "id": 31,
+    "terim": "Siteler Arası Betik Çalıştırma",
+    "ingilizce": "Cross-Site Scripting (XSS)",
+    "hafta": 12,
+    "tanim": "Dışarıdan gelen metnin sayfada JavaScript kodu gibi çalışmasına yol açan açıktır. Bu yüzden kartları innerHTML ile değil createElement ve textContent kullanarak basarız.",
+    "ornek": "kavramlar.json içindeki bir tanımda etiket olsa bile textContent onu düz yazı olarak gösterir."
+  },
+  {
+    "id": 32,
+    "terim": "Web Erişilebilirliği",
+    "ingilizce": "Web Accessibility (a11y)",
+    "hafta": 12,
+    "tanim": "Sitenin klavye ya da ekran okuyucu kullanan herkes tarafından rahatça gezilebilmesidir.",
+    "ornek": "Arama kutusuna label bağlamak ve koyu yazıya açık arka plan seçmek kontrastı iyileştirir."
   }
 ]
