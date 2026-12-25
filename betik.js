@@ -5,6 +5,7 @@ const kartKapsayici = document.getElementById("kart-kapsayici");
 const durumBilgisi = document.getElementById("durum-bilgisi");
 const aramaKutusu = document.getElementById("arama-kutusu");
 const haftaDugmeleri = document.querySelectorAll(".hafta-dugme");
+const temaDugmesi = document.getElementById("tema-dugmesi");
 
 // listeye gore article kartlarini olustur
 function kartlariCiz(liste) {
@@ -108,5 +109,15 @@ for (const dugme of haftaDugmeleri) {
     filtreleVeCiz();
   });
 }
+
+// ek ozellik: acik/koyu tema gecisi
+temaDugmesi.addEventListener("click", function () {
+  const koyuMu = document.body.classList.toggle("koyu-tema");
+  if (koyuMu) {
+    temaDugmesi.textContent = "Açık Tema";
+  } else {
+    temaDugmesi.textContent = "Koyu Tema";
+  }
+});
 
 kavramlariYukle();
